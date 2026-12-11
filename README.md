@@ -1,6 +1,6 @@
 # Smart Inventory Consolidation Algorithm
 
-**Role:** Data Analyst & Lean Six Sigma Lead  
+**Role:** Warehouse Supervisor  
 **Timeline:** 2025 – 2026  
 *(Note: Proprietary data and exact warehouse metrics have been sanitized for public portfolio display).*
 
