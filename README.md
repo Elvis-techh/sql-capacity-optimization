@@ -1,4 +1,4 @@
-# Smart Inventory Consolidation Algorithm (Lean Six Sigma Yellow Belt)
+# Smart Inventory Consolidation Algorithm
 
 **Role:** Data Analyst & Lean Six Sigma Lead  
 **Timeline:** 2025 – 2026  
@@ -12,7 +12,7 @@ As the logistics facility approached peak capacity, overall storage density bega
 This fragmentation created a massive opportunity cost. Valuable rack space was being artificially consumed by half-empty pallets, forcing the business into a perceived capacity shortage and increasing the labor overhead required to pick and stow items.
 
 ## 💡 The Solution (Data-Driven Consolidation)
-As part of my Lean Six Sigma Yellow Belt certification, I designed a SQL-based logic engine to automatically identify and resolve storage fragmentation.
+I designed a SQL-based logic engine to automatically identify and resolve storage fragmentation.
 
 * **Targeted Algorithm:** I wrote complex SQL queries against the live enterprise database to identify underutilized storage locations and mathematically pair them for consolidation. 
 * **Optimized Labor Directives:** Instead of blind audits, the algorithm generated precise source-to-destination move sheets. It calculated exactly which inventory transfers would free up the maximum amount of full pallet locations with the fewest amount of labor touches.
